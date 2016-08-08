@@ -6,4 +6,4 @@ When you follow their installation guide be sure to add **KML_DIR** variable on 
 
 On the other hand, if it's the first time that you install IBRI and use their **installer.py** script you will be able to add it following the prompt.
 
-
+Afet that, when you create a new tour in their tool it will be stored in PILT system and will be able to displayed on the LG system
