@@ -21,4 +21,11 @@ Some times python processes still runs in background after the Ctrl+C closing, y
 `kill -9 <python_pids>`
 
 
+**When I try to install mkvirtualenv it doesn't work**
+
+First of all be sure to have virtualenv installed, if doesn't:
+`sudo apt-get install virtualenv`
+
+Second step, follow the mkvirtualenv [instructions](https://virtualenvwrapper.readthedocs.io/en/latest/) to install it.
+
 
